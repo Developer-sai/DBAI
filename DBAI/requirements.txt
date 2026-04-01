@@ -1,0 +1,30 @@
+langgraph>=0.2.0
+langchain>=0.2.0
+langchain-openai>=0.1.0
+langchain-groq>=0.1.0
+groq>=0.5.0
+langchain-mcp-adapters>=0.1.0
+fastapi>=0.104.1
+uvicorn>=0.24.0
+pydantic>=2.5.0
+redis>=5.0.0
+langgraph-checkpoint-redis>=0.0.8
+pymongo>=4.6.0
+motor>=3.3.1
+langfuse>=2.0.0
+python-dotenv>=1.0.0
+typing-extensions>=4.8.0
+sseclient-py>=1.8.0
+requests>=2.31.0
+python-docx>=1.1.2
+pypdf>=5.0.1
+PyMuPDF>=1.24.0
+httpx>=0.27.0
+anyio>=4.0.0
+# New DBAI dependencies
+matplotlib>=3.8.0
+numpy>=1.26.0
+APScheduler>=3.10.0
+python-multipart>=0.0.9
+# AG-UI protocol – connects LangGraph agent to CopilotKit / any AG-UI frontend
+ag-ui-protocol>=0.3.0

@@ -1,0 +1,54 @@
+{
+  "mcpServers": {
+    "mysql": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-mysql"],
+      "env": {
+        "MYSQL_HOST": "localhost",
+        "MYSQL_PORT": "3306",
+        "MYSQL_USER": "root",
+        "MYSQL_PASSWORD": "password",
+        "MYSQL_DATABASE": "your_database"
+      }
+    },
+    "oracledb": {
+      "command": "python",
+      "args": ["-m", "mcp_oracle"],
+      "env": {
+        "ORACLE_DSN": "localhost:1521/ORCLCDB",
+        "ORACLE_USER": "your_user",
+        "ORACLE_PASSWORD": "your_password"
+      }
+    },
+    "postgresql": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-postgres"],
+      "env": {
+        "POSTGRES_CONNECTION_STRING": "postgresql://user:password@localhost:5432/your_database"
+      }
+    },
+    "filesystem": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-filesystem", "/data"],
+      "env": {}
+    },
+    "sqlite": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-sqlite", "--db-path", "/data/local.db"],
+      "env": {}
+    }
+  },
+  "_integrations_note": {
+    "description": "Additional data sources available via REST API MCP adapters. Configure credentials in .env",
+    "available": [
+      "Shopify (SHOPIFY_STORE_URL, SHOPIFY_ACCESS_TOKEN)",
+      "Google Analytics (GOOGLE_ANALYTICS_KEY_FILE, GA_PROPERTY_ID)",
+      "HubSpot (HUBSPOT_ACCESS_TOKEN)",
+      "Tally (TALLY_COMPANY_ID, TALLY_HOST)",
+      "Slack (SLACK_BOT_TOKEN)",
+      "Amazon Seller Central (AMAZON_SELLER_ID, AMAZON_ACCESS_KEY)",
+      "Firebase (FIREBASE_SERVICE_ACCOUNT_KEY)",
+      "Meta Ads (META_ACCESS_TOKEN, META_AD_ACCOUNT_ID)"
+    ]
+  }
+}
